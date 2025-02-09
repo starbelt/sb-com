@@ -5097,6 +5097,213 @@
 				)
 			)
 		)
+		(symbol "sb-com:PTS810SJK250SMTR_LFS"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "S"
+				(at 26.67 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "PTS810SJK250SMTR_LFS"
+				(at 26.67 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "PTS810SJK250SMTRLFS"
+				(at 26.67 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.ckswitches.com/media/1476/pts810.pdf"
+				(at 26.67 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "TACTILE SWITCH, SPST, 0.05A, 16VDC, SMD"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "2.7"
+				(at 26.67 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "C & K COMPONENTS"
+				(at 26.67 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "PTS810SJK250SMTR LFS"
+				(at 26.67 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "611-PTS810SJK250SMTR"
+				(at 26.67 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/CK/PTS810SJK250SMTR-LFS?qs=Imq1NPwxi77Ow0tzRIznfA%3D%3D"
+				(at 26.67 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 26.67 -894.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 26.67 -994.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "PTS810SJK250SMTR_LFS_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 25.4 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "NO_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 0 180)
+					(length 5.08)
+					(name "NO_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "COM_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 -2.54 180)
+					(length 5.08)
+					(name "COM_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "sb-com:SG73P1JTTD5101F"
 			(pin_names hide)
 			(exclude_from_sim no)
@@ -7263,6 +7470,12 @@
 		(uuid "146d8e82-70b7-40bf-acb2-f31e8eaccd4b")
 	)
 	(junction
+		(at 16.51 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16d7989e-64ce-4490-a984-cc9d964af2f0")
+	)
+	(junction
 		(at 156.21 173.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7303,6 +7516,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78c1bf3d-ab75-4d17-9ebf-64a0420f5f79")
+	)
+	(junction
+		(at 64.77 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7cf81d17-1dcc-4f2d-8f5b-be87587b3ad5")
 	)
 	(junction
 		(at 187.96 60.96)
@@ -7459,10 +7678,6 @@
 		(uuid "65dbbba0-65d8-419f-b2dc-5e0edcdb1084")
 	)
 	(no_connect
-		(at 104.14 132.08)
-		(uuid "69cf4a90-2456-44df-aabe-a4a3916c28e1")
-	)
-	(no_connect
 		(at 69.85 21.59)
 		(uuid "71355109-b892-4583-a895-5c810fb7df44")
 	)
@@ -7481,10 +7696,6 @@
 	(no_connect
 		(at 87.63 190.5)
 		(uuid "7d574335-dbe5-438e-a8a3-7f34b2a2add4")
-	)
-	(no_connect
-		(at 106.68 132.08)
-		(uuid "818e8f5d-1ecc-4219-8972-afa2cf98306b")
 	)
 	(no_connect
 		(at 252.73 29.21)
@@ -7758,6 +7969,16 @@
 	)
 	(wire
 		(pts
+			(xy 16.51 101.6) (xy 16.51 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19854f37-a4e4-4dcf-98aa-dc0c57595349")
+	)
+	(wire
+		(pts
 			(xy 81.28 101.6) (xy 66.04 101.6)
 		)
 		(stroke
@@ -7835,6 +8056,16 @@
 			(type default)
 		)
 		(uuid "23bc8e52-b7d7-48f5-b912-10a84f39f86a")
+	)
+	(wire
+		(pts
+			(xy 64.77 151.13) (xy 95.25 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23c1bf89-7129-44a1-9877-7f9a42554349")
 	)
 	(wire
 		(pts
@@ -8148,6 +8379,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 161.29) (xy 64.77 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "699786ad-125c-4632-bbe7-183ff676dc79")
+	)
+	(wire
+		(pts
 			(xy 91.44 60.96) (xy 91.44 55.88)
 		)
 		(stroke
@@ -8335,6 +8576,16 @@
 			(type default)
 		)
 		(uuid "8f7e5394-9daa-4f0f-81b5-7902c42e42b7")
+	)
+	(wire
+		(pts
+			(xy 95.25 151.13) (xy 95.25 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ff748c1-1b22-4e9d-a91c-b1b9844150e7")
 	)
 	(wire
 		(pts
@@ -8828,6 +9079,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 148.59) (xy 64.77 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4325384-fbf3-4abb-bc00-cb8dd8ae0f55")
+	)
+	(wire
+		(pts
 			(xy 81.28 78.74) (xy 81.28 83.82)
 		)
 		(stroke
@@ -9136,6 +9397,26 @@
 		)
 		(uuid "6f5722ec-9dfc-411a-b104-8280387374f4")
 	)
+	(label "NRST"
+		(at 104.14 132.08 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8948338d-c90f-4f24-b1a3-80d719fbdf0d")
+	)
+	(label "NRST"
+		(at 64.77 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "925dbbfd-63ca-444e-b428-d1919d70738b")
+	)
 	(label "LED1"
 		(at 106.68 60.96 90)
 		(effects
@@ -9167,7 +9448,7 @@
 		(uuid "af0006dc-0fe9-4b38-9d5b-930c3fa1e132")
 	)
 	(label "CSN"
-		(at 106.68 132.08 270)
+		(at 99.06 132.08 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9237,7 +9518,7 @@
 		(uuid "cb1f964d-aa4c-4d72-a406-0674e7e65d92")
 	)
 	(label "MOSI"
-		(at 99.06 132.08 270)
+		(at 106.68 132.08 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9295,6 +9576,16 @@
 			(justify left bottom)
 		)
 		(uuid "e888d4cb-d767-473d-b7c1-473776601fd1")
+	)
+	(label "NRST"
+		(at 86.36 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ecb3dbd7-afac-4da7-819d-ff1e4598d8b4")
 	)
 	(label "EXT_3V3"
 		(at 26.67 29.21 0)
@@ -9658,6 +9949,72 @@
 			(project ""
 				(path "/a9b21e4b-8398-40ce-a3fa-dc86ec91454b"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 73.66 177.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ad9286a-7156-446a-b2d4-09dde65ec59f")
+		(property "Reference" "#PWR046"
+			(at 73.66 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 73.66 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 73.66 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2e902599-4e83-4177-a942-7b41fdc89475")
+		)
+		(instances
+			(project "sb-com"
+				(path "/a9b21e4b-8398-40ce-a3fa-dc86ec91454b"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -11829,6 +12186,146 @@
 			(project "sb-com"
 				(path "/a9b21e4b-8398-40ce-a3fa-dc86ec91454b"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-com:CGA3E3X7S2A104K080AB")
+		(at 86.36 177.8 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "539c540f-9aa4-4b32-8dde-d989e3a7bb74")
+		(property "Reference" "C14"
+			(at 80.01 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CGA3E3X7S2A104K080AB"
+			(at 80.01 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "sb-com:CAPC1608X90N"
+			(at 77.47 273.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://docs-europe.electrocomponents.com/webdocs/14e9/0900766b814e9125.pdf"
+			(at 77.47 373.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "TDK 0603 CGA3 100nF Ceramic Multilayer Capacitor, 100 V dc, +125C, X7S Dielectric, +/-10%"
+			(at 86.36 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.9"
+			(at 77.47 573.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "TDK"
+			(at 77.47 673.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CGA3E3X7S2A104K080AB"
+			(at 77.47 773.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "810-CGA3E3X7S2A104K"
+			(at 77.47 873.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TDK/CGA3E3X7S2A104K080AB?qs=NRhsANhppD%2FoNkgVXK1xWA%3D%3D"
+			(at 77.47 973.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" "CGA3E3X7S2A104K080AB"
+			(at 77.47 1073.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cga3e3x7s2a104k080ab/tdk?region=nac"
+			(at 77.47 1173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "78029bc7-c87e-4418-835a-a79bcf71765c")
+		)
+		(pin "1"
+			(uuid "7e3ad6d3-8e9a-4430-b39e-42e239fc27f7")
+		)
+		(instances
+			(project ""
+				(path "/a9b21e4b-8398-40ce-a3fa-dc86ec91454b"
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -14134,6 +14631,72 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 95.25 163.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "880ee96d-b52e-498f-b0b0-f17663167614")
+		(property "Reference" "#PWR045"
+			(at 95.25 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 95.25 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "acda3089-f2a6-4bb8-bd4d-ea0e13c776b5")
+		)
+		(instances
+			(project "sb-com"
+				(path "/a9b21e4b-8398-40ce-a3fa-dc86ec91454b"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 102.87 16.51 0)
 		(mirror y)
 		(unit 1)
@@ -15058,6 +15621,152 @@
 			(project "sb-com"
 				(path "/a9b21e4b-8398-40ce-a3fa-dc86ec91454b"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "sb-com:PTS810SJK250SMTR_LFS")
+		(at 64.77 161.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b1febd5c-5571-46ce-b9e2-40875c592c10")
+		(property "Reference" "S1"
+			(at 80.01 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PTS810SJK250SMTR_LFS"
+			(at 80.01 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "sb-com:PTS810SJK250SMTRLFS"
+			(at 91.44 256.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ckswitches.com/media/1476/pts810.pdf"
+			(at 91.44 356.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "TACTILE SWITCH, SPST, 0.05A, 16VDC, SMD"
+			(at 64.77 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "2.7"
+			(at 91.44 556.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "C & K COMPONENTS"
+			(at 91.44 656.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "PTS810SJK250SMTR LFS"
+			(at 91.44 756.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "611-PTS810SJK250SMTR"
+			(at 91.44 856.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/CK/PTS810SJK250SMTR-LFS?qs=Imq1NPwxi77Ow0tzRIznfA%3D%3D"
+			(at 91.44 956.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 91.44 1056.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 91.44 1156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a1623cfe-5632-4bce-8ca4-fd349bf3891c")
+		)
+		(pin "3"
+			(uuid "76c1f62d-90c3-4b7e-8213-87074d8d8ef2")
+		)
+		(pin "4"
+			(uuid "381c066d-f6ad-4ddb-9c2e-b71fa79bcfca")
+		)
+		(pin "1"
+			(uuid "5668ecd0-aced-48ef-a4b5-94c218e49d58")
+		)
+		(instances
+			(project ""
+				(path "/a9b21e4b-8398-40ce-a3fa-dc86ec91454b"
+					(reference "S1")
 					(unit 1)
 				)
 			)
@@ -18212,6 +18921,72 @@
 			(project "sb-com"
 				(path "/a9b21e4b-8398-40ce-a3fa-dc86ec91454b"
 					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 64.77 163.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb1d23d0-dd5c-4506-a6a5-fa04e176fea6")
+		(property "Reference" "#PWR044"
+			(at 64.77 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 64.77 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 64.77 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 64.77 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5b5ee13f-1bb4-4c62-8cff-daa257e6f88f")
+		)
+		(instances
+			(project "sb-com"
+				(path "/a9b21e4b-8398-40ce-a3fa-dc86ec91454b"
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)

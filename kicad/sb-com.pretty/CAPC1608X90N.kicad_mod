@@ -66,16 +66,6 @@
 	)
 	(attr smd)
 	(fp_line
-		(start 0 -0.3)
-		(end 0 0.3)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "dd11a70d-cb62-42cc-94b2-f8b2248ddf99")
-	)
-	(fp_line
 		(start -1.22 -0.62)
 		(end 1.22 -0.62)
 		(stroke

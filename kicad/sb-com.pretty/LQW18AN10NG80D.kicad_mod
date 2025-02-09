@@ -66,8 +66,8 @@
 	)
 	(attr smd)
 	(fp_line
-		(start -2 -1.495)
-		(end 2 -1.495)
+		(start -1.5 -0.75)
+		(end 1.5 -0.75)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -76,8 +76,8 @@
 		(uuid "288e1d04-114d-48fb-992d-2e8a7ef67b28")
 	)
 	(fp_line
-		(start -2 1.495)
-		(end -2 -1.495)
+		(start -1.5 0.75)
+		(end -1.5 -0.75)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -86,8 +86,8 @@
 		(uuid "2c28954a-1186-4d44-85dd-00f0cd726b73")
 	)
 	(fp_line
-		(start 2 -1.495)
-		(end 2 1.495)
+		(start 1.5 -0.75)
+		(end 1.5 0.75)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -96,8 +96,8 @@
 		(uuid "bb20b353-0a14-4297-8d87-0b6013be304d")
 	)
 	(fp_line
-		(start 2 1.495)
-		(end -2 1.495)
+		(start 1.5 0.75)
+		(end -1.5 0.75)
 		(stroke
 			(width 0.1)
 			(type solid)
