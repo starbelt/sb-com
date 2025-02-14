@@ -114,12 +114,12 @@ Arcs:
   * General Options: Plot footprint values, Plot footprint reference
     designators, Plot footprint text, Check zone fills before plotting, Tent
     vias
-  * Gerber Options: Generate Gerber job file, Use extended X2 format, Include
-    netlist attributes
+  * Gerber Options: Use extended X2 format, Include netlist attributes
 * Choose "Plot"
 * Choose "Generate Drill Files..."
   * Output folder: ../gerbers/
-  * Drill File Format: Excellon, Oval Holes Drill Mode: Use alternate drill mode
+  * Drill File Format: Excellon, PTH and NPTH in single file, Oval Holes Drill
+    Mode: Use alternate drill mode
   * Map File Format: Gerber X2
   * Dill Origin: Absolute
   * Drill Units: Millimeters

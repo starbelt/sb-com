@@ -4,7 +4,7 @@ Radio communication (COM) board software.
 
 **Dependencies**
 
-* A cross-compiler for the CDH micocontroller unit (MCU) (i.e., AArch32
+* A cross-compiler for the COM micocontroller unit (MCU) (i.e., AArch32
   bare-metal target)
 * A library for abstracting the MCU registers (i.e., libopencm3)
 * Tools for transferring compiled programs from the host computer to the MCU
@@ -13,7 +13,7 @@ Radio communication (COM) board software.
 **Setup dependencies**
 
 Bash commands assume the working directory (`pwd`) is
-`/path/to/vt-cdh-sp25/software/`.
+`/path/to/vt-com-sp25/software/`.
 
 ```bash
 # Download the cross-compiler appropriate for your system
@@ -38,14 +38,14 @@ sudo apt install stlink-tools
 ## Quickstart with Blink
 
 The `blink` directory contains a [README](blink/README.md) for compiling and
-loading a "blink" example onto the CDH board.
+loading a "blink" example onto the COM board.
 
 ## Directory Contents
 
 * [blink](blink/README.md): Example program for blinking LEDs
 * [documentation](documentation/README.md): Useful documentation
 * [gpio](gpio/README.md): Example program for toggling GPIOs
-* [scripts](scripts/README.md): Scripts and other files supporting CDH software
+* [scripts](scripts/README.md): Scripts and other files supporting COM software
 * [uart](uart/README.md): Example program for using UART
 * [rules.mk](rules.mk): Used by Makefiles
 * [README.md](README.md): This document
