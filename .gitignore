@@ -1,7 +1,19 @@
 # KiCad
+kicad/sb-com-backups/
+kicad/fp-info-cache
+kicad/sb-com.bak
+kicad/sb-com.kicad_prl
 
-fp-info-cache
-sb-com.bak
-sb-com.kicad_prl
+# software
+arm-gnu-toolchain-14.2.rel1-x86_64-arm-none-eabi/
+libopencm3/
+build/
+*.bin
+*.elf
+*.hex
+*.ld
+p3-env/
+__pycache__/
 
-sb-com-backups/
+# macOS
+.DS_Store
