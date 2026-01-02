@@ -19,10 +19,3 @@ To deactivate the Python virtual environment, use the following command:
 ```bash
 deactivate
 ```
-
-## License
-
-Written by Bradley Denby  
-Other contributors: None
-
-See the top-level LICENSE file for the license.

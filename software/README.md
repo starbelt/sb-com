@@ -8,7 +8,7 @@ Radio communication (COM) board software.
   bare-metal target)
 * A library for abstracting the MCU registers (i.e., libopencm3)
 * Tools for transferring compiled programs from the host computer to the MCU
-  (i.e., stlink tools)
+  (i.e., openocd)
 
 **Setup dependencies**
 
@@ -31,8 +31,8 @@ source sourcefile.txt
 cd ../libopencm3/
 make
 
-# Install stlink tools
-sudo apt install stlink-tools
+# Install openocd
+sudo apt install openocd
 ```
 
 ## Quickstart with Blink
@@ -49,10 +49,3 @@ loading a "blink" example onto the COM board.
 * [uart](uart/README.md): Example program for using UART
 * [rules.mk](rules.mk): Used by Makefiles
 * [README.md](README.md): This document
-
-## License
-
-Written by Bradley Denby  
-Other contributors: None
-
-See the top-level LICENSE file for the license.

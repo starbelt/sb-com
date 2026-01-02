@@ -10,6 +10,7 @@ Radio communication (COM) printed circuit board (PCB)
 * [footprints](footprints/README.md): Footprint files (`.kicad_mod`)
 * [gerbers](gerbers/README.md): The most recent RELEASE gerber files, unzipped
 * [kicad](kicad/README.md): KiCad project files
+* [software](software/README.md): Software for the board MCU
 * [versions](versions/README.md): All VERSIONS of gerber files released for
   manufacture, each as a `.zip` file
 * [BOM.csv](BOM.csv): Bill of materials
@@ -17,10 +18,3 @@ Radio communication (COM) printed circuit board (PCB)
 * [NOTES.md](NOTES.md): Step-by-step instructions for setting up KiCad,
   designing the board, and exporting Gerber files for manufacture
 * [README.md](README.md): This document
-
-## License
-
-Written by Bradley Denby  
-Other contributors: None
-
-See the top-level LICENSE file for the license.

@@ -8,7 +8,7 @@ Scripts and other files supporting COM software
 sudo apt install python3-venv
 sudo usermod -aG dialout $USER
 sudo shutdown --reboot now
-cd /path/to/vt-com-sp25/software/scripts/
+cd /path/to/sb-com/software/scripts/
 ./setup_dependencies.sh
 ```
 
@@ -22,10 +22,3 @@ cd /path/to/vt-com-sp25/software/scripts/
 * [sourcefile.txt](sourcefile.txt): `source sourcefile.txt` to place the MCU
   cross-compiler in your `$PATH`
 * [README.md](README.md): This document
-
-## License
-
-Written by Bradley Denby  
-Other contributors: None
-
-See the top-level LICENSE file for the license.

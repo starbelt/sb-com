@@ -33,10 +33,3 @@ Footprint files (`.kicad_mod`)
 * [SOD3716X135N.kicad_mod](SOD3716X135N.kicad_mod): Schottky diode
 * [SOT95P280X145-5N.kicad_mod](SOT95P280X145-5N.kicad_mod): LDO
 * [README.md](README.md): This document
-
-## License
-
-Written by Bradley Denby  
-Other contributors: None
-
-See the top-level LICENSE file for the license.

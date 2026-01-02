@@ -42,10 +42,3 @@ Component datasheets (`.pdf`)
 * [UPY_AQ_NP0_16V_to_50V_1-2399948.pdf](UPY_AQ_NP0_16V_to_50V_1-2399948.pdf):
   Capacitor
 * [README.md](README.md): This document
-
-## License
-
-Written by Bradley Denby  
-Other contributors: None
-
-See the top-level LICENSE file for the license.

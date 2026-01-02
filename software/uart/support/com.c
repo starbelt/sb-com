@@ -194,7 +194,7 @@ void init_uart(void) {
   gpio_mode_setup(P0, GPIO_MODE_OUTPUT, GPIO_PUPD_PULLUP, GPIO4);
   uart_configure( // TX1 is P0.04 and RX1 is P0.05
    UART0, GPIO4, GPIO5, GPIO_UNCONNECTED, GPIO_UNCONNECTED,
-   UART_BAUD_115200, 0
+   UART_BAUD_9600, 0
   );
   uart_enable(UART0);
 }
@@ -231,6 +231,7 @@ void tx_uart(tx_cmd_buff_t* tx_cmd_buff_o) {
     uint8_t b = pop_tx_cmd_buff(tx_cmd_buff_o);      // Pop byte from TX buffer
     uart_send(UART0,b);                              // Send byte to TX pin
     while(!UART_EVENT_TXDRDY(UART0)) {}              // Wait until TXD is ready
+    UART_EVENT_TXDRDY(UART0) = 0;                    // Clear TXDRDY event
     if(tx_cmd_buff_o->empty) {                       // if TX buffer empty
       gpio_toggle(P0, GPIO30);                       //  Toggle LED1
       gpio_toggle(P0, GPIO29);                       //  Toggle LED2

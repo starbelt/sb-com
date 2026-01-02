@@ -37,10 +37,3 @@ Component files (`.kicad_sym`)
 * [SML-D12P8WT86C.kicad_sym](SML-D12P8WT86C.kicad_sym): Green LED
 * [TLV73333PQDBVRQ1.kicad_sym](TLV73333PQDBVRQ1.kicad_sym): LDO
 * [README.md](README.md): This document
-
-## License
-
-Written by Bradley Denby  
-Other contributors: None
-
-See the top-level LICENSE file for the license.

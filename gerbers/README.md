@@ -17,10 +17,3 @@ The most recent RELEASE gerber files, unzipped
 * [sb-com-In1_Cu.gbr](sb-com-In1_Cu.gbr): Inner copper layer 1
 * [sb-com-In2_Cu.gbr](sb-com-In2_Cu.gbr): Inner copper layer 2
 * [README.md](README.md): This document
-
-## License
-
-Written by Bradley Denby  
-Other contributors: None
-
-See the top-level LICENSE file for the license.

@@ -9,8 +9,9 @@ sudo apt install kicad
 ```
 
 * Open KiCad and choose `File > New Project...`. Select the project location.
-  **Un-check "Create a new directory for the project,"** and type the project
-  name (here: `sb-com`). If asked for confirmation, choose "Yes" to continue.
+  **Un-check "Create a new folder for the project,"** and type the project name
+  (e.g., `sb-com` or `sb-com-year-team-name`). If asked for confirmation, choose
+  "Yes" to continue.
 
 * Launch the Schematic Editor. Accept "Copy default global symbol library table
   (recommended)" if prompted. Choose `File > Page Settings...`, select
@@ -20,7 +21,8 @@ sudo apt install kicad
   Schematic Editor.
 
 * Using the Symbol Editor, choose `File > New Library...` and choose the
-  "Project" scope when prompted. Enter the project name (here: `sb-com`).
+  "Project" scope when prompted. Enter the project name (e.g., `sb-com` or
+  `sb-com-year-team-name`).
 
 * Import the `.kicad_sym` files from the `components/` directory. New symbols
   can be obtained from `componentsearchengine.com` (free account required).
@@ -28,7 +30,8 @@ sudo apt install kicad
 
 * Open the Footprint Editor. Accept "Copy default global footprint library table
   (recommended)" if prompted. Choose `File > New Library...` and choose the
-  "Project" scope when prompted. Enter the project name (here: `sb-com`).
+  "Project" scope when prompted. Enter the project name (e.g., `sb-com` or
+  `sb-com-year-team-name`).
 
 * Import the `.kicad_mod` files from the `footprints/` directory. New footprints
   can be obtained from `componentsearchengine.com`. Select
@@ -41,8 +44,9 @@ sudo apt install kicad
 * Lay out the schematic in the Schematic Editor. Set the label values.
 
 * From the Schematic Editor, select `Tools > Annotate Schematic...` and choose
-  "Use the entire schematic;" "Keep existing annotations;" "Sort components by X
-  position;" and "Use first free number after 0."
+  "Scope: Entire schematic;" "Options: Keep existing annotations;" "Order: Sort
+  symbols by X position;" and "Numbering: Use first free number after: 0." Leave
+  "Recurse into subsheets" checked. Select "Annotate."
 
 * Also from the Schematic Editor, choose `Tools > Assign Footprints...` and set
   the footprints.
@@ -54,7 +58,7 @@ sudo apt install kicad
 
 * Choose `File > Board Setup...` and under "Board Stackup > Physical Stackup,"
   choose Copper layers: 4. Enter the layer information from the fabrication
-  company.
+  company. OSH Park example:
   * F.Silkscreen: Color "White"
   * F.Paste: No editable settings
   * F.Mask: Thickness "0.0152 mm"; Color "Purple"
@@ -76,7 +80,7 @@ sudo apt install kicad
 * Under "Design Rules > Constraints," set the Silkscreen Minimum text height to
   0.5 mm. Select "OK" to accept the updated Board Setup settings.
 
-* Add the PCB outline with graphic lines.
+* Add the PCB outline with graphic lines in the Edge.Cuts layer.
 
 **Graphic Lines for PCB Edge**
 
@@ -96,13 +100,6 @@ Arcs:
   Update PCB.
 
 * Place the components, vias, and tracks.
-  * Mounting Holes: (141.5, 101.5)
-  * Top GPIO Header: (141.5, 82.45)
-  * Bot GPIO Header: (141.5, 120.55)
-  * 4 TL GPIO Header: (122.45, 88.8); 90 degrees
-  * 3 TR GPIO Header: (160.55, 88.8); 90 degrees
-  * 2 BL GPIO Header: (122.45, 114.2); -90 degrees
-  * 1 BR GPIO Header: (160.55, 114.2); -90 degrees
 
 ## Generating Gerbers
 
@@ -111,9 +108,8 @@ Arcs:
   * Output directory: ../gerbers/
   * Included Layers: F.Cu, In1.Cu, In2.Cu, B.Cu, F.Paste, B.Paste, F.Silkscreen,
     B.Silkscreen, F.Mask, B.Mask, Edge.Cuts
-  * General Options: Plot footprint values, Plot footprint reference
-    designators, Plot footprint text, Check zone fills before plotting, Tent
-    vias
+  * General Options: Plot footprint values, Plot reference designators, Plot
+    footprint text, Check zone fills before plotting, Tent vias
   * Gerber Options: Use extended X2 format, Include netlist attributes
 * Choose "Plot"
 * Choose "Generate Drill Files..."

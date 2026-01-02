@@ -36,10 +36,3 @@
 * [SML-D12P8WT86C.stp](SML-D12P8WT86C.stp): Green LED
 * [TLV73333PQDBVRQ1.stp](TLV73333PQDBVRQ1.stp): LDO
 * [README.md](README.md): This document
-
-## License
-
-Written by Bradley Denby  
-Other contributors: None
-
-See the top-level LICENSE file for the license.
