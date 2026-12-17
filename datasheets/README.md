@@ -36,7 +36,7 @@ Component datasheets (`.pdf`)
 * [nRF52833_PS_v1.7.pdf](nRF52833_PS_v1.7.pdf): RF MCU
 * [pts810-3050339.pdf](pts810-3050339.pdf): Tactile switch
 * [SG73P.pdf](SG73P.pdf): Resistor
-* [SG73P.pdf](SG73P.pdf): Resistor
+* [SG73S.pdf](SG73S.pdf): Resistor
 * [sml-d12p8wt86c-e.pdf](sml-d12p8wt86c-e.pdf): LED
 * [tlv733p-q1.pdf](tlv733p-q1.pdf): LDO
 * [UPY_AQ_NP0_16V_to_50V_1-2399948.pdf](UPY_AQ_NP0_16V_to_50V_1-2399948.pdf):

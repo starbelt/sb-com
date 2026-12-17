@@ -4,7 +4,7 @@
 # A bash script to set up the Python 3 virtual environment
 #
 # Usage: ./setup_dependencies.sh
-#  - Must execute from the vt-cdh-sp25/software/scripts directory
+#  - Must execute from the sb-com/software/scripts directory
 # Prerequisites:
 #  - sudo apt install python3-venv
 # Arguments:

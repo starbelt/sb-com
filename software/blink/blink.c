@@ -1,5 +1,5 @@
 // blink.c
-// Blinks LEDs on the CDH board
+// Blinks LEDs on the COM board
 //
 // Written by Bradley Denby
 // Other contributors: None

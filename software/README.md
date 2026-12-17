@@ -4,7 +4,7 @@ Radio communication (COM) board software.
 
 **Dependencies**
 
-* A cross-compiler for the COM micocontroller unit (MCU) (i.e., AArch32
+* A cross-compiler for the COM microcontroller unit (MCU) (i.e., AArch32
   bare-metal target)
 * A library for abstracting the MCU registers (i.e., libopencm3)
 * Tools for transferring compiled programs from the host computer to the MCU
@@ -13,7 +13,7 @@ Radio communication (COM) board software.
 **Setup dependencies**
 
 Bash commands assume the working directory (`pwd`) is
-`/path/to/vt-com-sp25/software/`.
+`/path/to/sb-com/software/`.
 
 ```bash
 # Download the cross-compiler appropriate for your system

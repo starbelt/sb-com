@@ -17,8 +17,10 @@ cd /path/to/sb-com/software/scripts/
 * [py-tab](py-tab/README.md): Python implementation of TAB
 * [rx](rx/README.md): A Python receiver example
 * [tx](tx/README.md): A Python transmitter example
-* [setup_dependencies.sh](setup_dependencies.sh): Run this script to setup the
+* [nrf52.cfg](nrf52.cfg): nRF52 configuration
+* [setup_dependencies.sh](setup_dependencies.sh): Run this script to set up the
   Python 3 virtual environment
 * [sourcefile.txt](sourcefile.txt): `source sourcefile.txt` to place the MCU
   cross-compiler in your `$PATH`
+* [stlink.cfg](stlink.cfg): STLINK configuration
 * [README.md](README.md): This document

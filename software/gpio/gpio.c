@@ -1,5 +1,5 @@
 // gpio.c
-// Toggles GPIOs on the CDH board
+// Toggles GPIOs on the COM board
 //
 // Written by Bradley Denby
 // Other contributors: None

@@ -1,8 +1,10 @@
 # KiCad
-kicad/sb-com-backups/
 kicad/fp-info-cache
-kicad/sb-com.bak
+kicad/sb-com-backups/
 kicad/sb-com.kicad_prl
+kicad/.history/
+kicad/*.bak
+kicad/*.lck
 
 # software
 arm-gnu-toolchain-14.2.rel1-x86_64-arm-none-eabi/

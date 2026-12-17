@@ -3,7 +3,7 @@
 * Install the correct version
 
 ```bash
-sudo add-apt-repository ppa:kicad/kicad-8.0-releases
+sudo add-apt-repository ppa:kicad/kicad-10.0-releases
 sudo apt update
 sudo apt install kicad
 ```
@@ -21,7 +21,7 @@ sudo apt install kicad
   Schematic Editor.
 
 * Using the Symbol Editor, choose `File > New Library...` and choose the
-  "Project" scope when prompted. Enter the project name (e.g., `sb-com` or
+  "Project" (not global) scope. Enter the project name (e.g., `sb-com` or
   `sb-com-year-team-name`).
 
 * Import the `.kicad_sym` files from the `components/` directory. New symbols
@@ -30,7 +30,7 @@ sudo apt install kicad
 
 * Open the Footprint Editor. Accept "Copy default global footprint library table
   (recommended)" if prompted. Choose `File > New Library...` and choose the
-  "Project" scope when prompted. Enter the project name (e.g., `sb-com` or
+  "Project" (not global) scope. Enter the project name (e.g., `sb-com` or
   `sb-com-year-team-name`).
 
 * Import the `.kicad_mod` files from the `footprints/` directory. New footprints
@@ -78,7 +78,8 @@ sudo apt install kicad
   other layers may be disabled. All four planes are mixed.
 
 * Under "Design Rules > Constraints," set the Silkscreen Minimum text height to
-  0.5 mm. Select "OK" to accept the updated Board Setup settings.
+  0.5 mm. Set the Copper to edge clearance to 0.4 mm. Select "OK" to accept the
+  updated Board Setup settings.
 
 * Add the PCB outline with graphic lines in the Edge.Cuts layer.
 
@@ -108,16 +109,13 @@ Arcs:
   * Output directory: ../gerbers/
   * Included Layers: F.Cu, In1.Cu, In2.Cu, B.Cu, F.Paste, B.Paste, F.Silkscreen,
     B.Silkscreen, F.Mask, B.Mask, Edge.Cuts
-  * General Options: Plot footprint values, Plot reference designators, Plot
-    footprint text, Check zone fills before plotting, Tent vias
+  * General Options: use defaults
   * Gerber Options: Use extended X2 format, Include netlist attributes
 * Choose "Plot"
 * Choose "Generate Drill Files..."
   * Output folder: ../gerbers/
-  * Drill File Format: Excellon, PTH and NPTH in single file, Oval Holes Drill
-    Mode: Use alternate drill mode
-  * Map File Format: Gerber X2
-  * Dill Origin: Absolute
+  * Drill File Format: Excellon; PTH and NPTH in single file
+  * Drill Origin: Absolute
   * Drill Units: Millimeters
   * Zeros Format: Decimal format (recommended)
-* Choose "Generate Drill File"
+* Choose "Generate"
